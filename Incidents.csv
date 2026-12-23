@@ -1,0 +1,5 @@
+Incident_ID,Incident_Type,Username,Source_IP,Failed_Attempts,Status
+INC-001,Multiple Failed Logins,employee01,192.0.2.45,15,Under Investigation
+INC-002,Suspicious Login,admin,192.0.2.60,8,Under Investigation
+INC-003,Possible Data Exfiltration,employee02,192.0.2.80,0,Under Investigation
+INC-004,Repeated Failed Logins,employee03,192.0.2.45,12,Under Investigation

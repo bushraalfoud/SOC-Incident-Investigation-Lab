@@ -1,0 +1,9 @@
+Incident ID: INC-001
+
+Investigation Notes:
+
+- 15 failed login attempts were recorded for employee01.
+- Source IP: 192.0.2.45.
+- The same source IP was associated with another incident (INC-004).
+- Potential brute-force activity.
+- Further investigation is required to determine the nature of the activity.

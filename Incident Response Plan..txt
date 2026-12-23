@@ -1,0 +1,31 @@
+INCIDENT RESPONSE PLAN
+
+Incident ID: INC-001
+Incident Type: Multiple Failed Logins
+Affected Account: employee01
+Source IP: 192.0.2.45
+
+1. Objective
+To investigate suspicious login activity and prevent unauthorized access to the affected account.
+2. Initial Response Actions
+
+- Review the suspicious login activity.
+- Identify the source IP address.
+- Verify whether the successful login was authorized.
+- Monitor the affected account for further suspicious activity.
+3. Containment
+
+- Temporarily restrict the affected account if unauthorized access is confirmed.
+- Block the suspicious source IP if malicious activity is verified.
+- Prevent further unauthorized access.
+4. Eradication and Recovery
+
+- Reset the affected account password if compromise is confirmed.
+- Review account activity for additional suspicious behavior.
+- Restore normal account access after security verification.
+5. Lessons Learned
+
+- Enforce strong password policies.
+- Enable multi-factor authentication (MFA).
+- Monitor login activity regularly.
+- Improve account security awareness.
